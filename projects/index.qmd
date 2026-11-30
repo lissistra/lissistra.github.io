@@ -1,0 +1,38 @@
+---
+title: "The Political News Trust Gap"
+description: "Does following political news more closely go hand in hand with trusting politicians less — and does that differ by age?"
+date: 2026-11-14
+categories: [Survey data, Politics, Python]
+image: thumbnail.png
+---
+
+::: {.stack}
+European Social Survey Round 11 · Python
+:::
+
+## The question
+
+Do people who consume more political news trust politicians less? And is that link different for younger and older Europeans?
+
+## Data
+
+- **European Social Survey (ESS), Round 11**: TODO: number of countries and respondents
+- **Key variables:** time spent on political news, trust in politicians, age group
+
+## Approach
+
+TODO: how you cleaned the data, the age groups you used, and the method (e.g. regression, comparisons by age group).
+
+## Findings
+
+![](chart1.png)
+
+TODO: 2–3 sentences on what the chart shows.
+
+## What I'd do next
+
+TODO
+
+## Links
+
+[Code on GitHub](https://github.com/lissistra/news-vs-political-trust) · [Slides](slides.pdf)

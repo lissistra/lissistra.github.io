@@ -3,6 +3,17 @@
     "listing": "/projects.html",
     "items": [
       "/projects/margherita-index/index.html",
+      "/projects/news-trust/index.html",
+      "/projects/index.html",
+      "/projects/do-hits-travel/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/margherita-index/index.html",
+      "/projects/news-trust/index.html",
+      "/projects/index.html",
       "/projects/do-hits-travel/index.html"
     ]
   }

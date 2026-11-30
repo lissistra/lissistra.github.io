@@ -35,6 +35,104 @@
     "text": "Links\nCode on GitHub"
   },
   {
+    "objectID": "projects/news-trust/index.html",
+    "href": "projects/news-trust/index.html",
+    "title": "The Political News Trust Gap",
+    "section": "",
+    "text": "European Social Survey Round 11 · Python"
+  },
+  {
+    "objectID": "projects/news-trust/index.html#the-question",
+    "href": "projects/news-trust/index.html#the-question",
+    "title": "The Political News Trust Gap",
+    "section": "The question",
+    "text": "The question\nDo people who consume more political news trust politicians less? And is that link different for younger and older Europeans?"
+  },
+  {
+    "objectID": "projects/news-trust/index.html#data",
+    "href": "projects/news-trust/index.html#data",
+    "title": "The Political News Trust Gap",
+    "section": "Data",
+    "text": "Data\n\nEuropean Social Survey (ESS), Round 11: TODO: number of countries and respondents\nKey variables: time spent on political news, trust in politicians, age group"
+  },
+  {
+    "objectID": "projects/news-trust/index.html#approach",
+    "href": "projects/news-trust/index.html#approach",
+    "title": "The Political News Trust Gap",
+    "section": "Approach",
+    "text": "Approach\nTODO: how you cleaned the data, the age groups you used, and the method (e.g. regression, comparisons by age group)."
+  },
+  {
+    "objectID": "projects/news-trust/index.html#findings",
+    "href": "projects/news-trust/index.html#findings",
+    "title": "The Political News Trust Gap",
+    "section": "Findings",
+    "text": "Findings\n\nTODO: 2–3 sentences on what the chart shows."
+  },
+  {
+    "objectID": "projects/news-trust/index.html#what-id-do-next",
+    "href": "projects/news-trust/index.html#what-id-do-next",
+    "title": "The Political News Trust Gap",
+    "section": "What I’d do next",
+    "text": "What I’d do next\nTODO"
+  },
+  {
+    "objectID": "projects/news-trust/index.html#links",
+    "href": "projects/news-trust/index.html#links",
+    "title": "The Political News Trust Gap",
+    "section": "Links",
+    "text": "Links\nCode on GitHub · Slides"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "The Political News Trust Gap",
+    "section": "",
+    "text": "European Social Survey Round 11 · Python"
+  },
+  {
+    "objectID": "projects/index.html#the-question",
+    "href": "projects/index.html#the-question",
+    "title": "The Political News Trust Gap",
+    "section": "The question",
+    "text": "The question\nDo people who consume more political news trust politicians less? And is that link different for younger and older Europeans?"
+  },
+  {
+    "objectID": "projects/index.html#data",
+    "href": "projects/index.html#data",
+    "title": "The Political News Trust Gap",
+    "section": "Data",
+    "text": "Data\n\nEuropean Social Survey (ESS), Round 11: TODO: number of countries and respondents\nKey variables: time spent on political news, trust in politicians, age group"
+  },
+  {
+    "objectID": "projects/index.html#approach",
+    "href": "projects/index.html#approach",
+    "title": "The Political News Trust Gap",
+    "section": "Approach",
+    "text": "Approach\nTODO: how you cleaned the data, the age groups you used, and the method (e.g. regression, comparisons by age group)."
+  },
+  {
+    "objectID": "projects/index.html#findings",
+    "href": "projects/index.html#findings",
+    "title": "The Political News Trust Gap",
+    "section": "Findings",
+    "text": "Findings\n\nTODO: 2–3 sentences on what the chart shows."
+  },
+  {
+    "objectID": "projects/index.html#what-id-do-next",
+    "href": "projects/index.html#what-id-do-next",
+    "title": "The Political News Trust Gap",
+    "section": "What I’d do next",
+    "text": "What I’d do next\nTODO"
+  },
+  {
+    "objectID": "projects/index.html#links",
+    "href": "projects/index.html#links",
+    "title": "The Political News Trust Gap",
+    "section": "Links",
+    "text": "Links\nCode on GitHub · Slides"
+  },
+  {
     "objectID": "projects/do-hits-travel/index.html",
     "href": "projects/do-hits-travel/index.html",
     "title": "Do Hits Travel?",
@@ -74,14 +172,14 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "The Copenhagen Margherita Index\n\n\n\nWeb scraping\n\n\nCopenhagen\n\n\nR\n\n\n\nWhat does a Margherita cost across Copenhagen’s districts — and does it track income and rent?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDo Hits Travel?\n\n\n\nSpotify\n\n\nPython\n\n\nSQL\n\n\n\nDoes early chart success in one music market predict success in another?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "The Copenhagen Margherita Index\n\n\n\nWeb scraping\n\n\nCopenhagen\n\n\nR\n\n\n\nWhat does a Margherita cost across Copenhagen’s districts — and does it track income and rent?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Political News Trust Gap\n\n\n\nSurvey data\n\n\nPolitics\n\n\nPython\n\n\n\nDoes following political news more closely go hand in hand with trusting politicians less — and does that differ by age?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Political News Trust Gap\n\n\n\nSurvey data\n\n\nPolitics\n\n\nPython\n\n\n\nDoes following political news more closely go hand in hand with trusting politicians less — and does that differ by age?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDo Hits Travel?\n\n\n\nSpotify\n\n\nPython\n\n\nSQL\n\n\n\nDoes early chart success in one music market predict success in another?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Lissi Strasser",
     "section": "",
-    "text": "Hi, I’m Lissi — an MSc student in Social Data Science at the University of Copenhagen, with a background in political science (BA, University of Mannheim) and hands-on experience in market research.\nI like questions that sit between people and data: what travels across borders, what things cost where, and how trust and opinion form. I work in R, Python and SQL, and I care about turning analysis into something people can actually read."
+    "text": "GitHub\n  \n  \n    \n     Email\n  \n  \n    \n     CV\n  \n\n  \n  \nHi, I’m Lissi — an MSc student in Social Data Science at the University of Copenhagen, with a background in political science (BA, University of Mannheim) and hands-on experience in market research.\nI’m endlessly curious about why people choose what they choose — why one pizza place is always packed, why some songs travel across the world, and what makes a theme park visitor come back for another ride. I’ve explored those questions from both sides: chatting with people in interviews and international study communities, and digging through visitor and market data until the patterns show up. My favourite tools are R, Python and SQL, and my favourite part is the moment a messy dataset turns into a story a team can actually use."
   },
   {
     "objectID": "index.html#currently",
@@ -91,11 +189,18 @@
     "text": "Currently\n\nStudent Business Analyst at Klarifi\nMSc Social Data Science, University of Copenhagen (2026–2028)"
   },
   {
+    "objectID": "index.html#toolkit",
+    "href": "index.html#toolkit",
+    "title": "Lissi Strasser",
+    "section": "Toolkit",
+    "text": "Toolkit\n\nCode: R, Python, SQL\nTools: Tableau, Shiny, Quarto, Git\nLanguages: German, English"
+  },
+  {
     "objectID": "index.html#selected-projects",
     "href": "index.html#selected-projects",
     "title": "Lissi Strasser",
     "section": "Selected projects",
-    "text": "Selected projects\n\nThe Copenhagen Margherita Index: Wolt pizza prices vs. income and rent across Copenhagen\nDo Hits Travel?: Spotify chart success across markets\n\n→ All projects"
+    "text": "Selected projects\n\n\n\n\n\n\n\n\nThe Copenhagen Margherita Index\n\n\n\nWeb scraping\n\n\nCopenhagen\n\n\nR\n\n\n\nWhat does a Margherita cost across Copenhagen’s districts — and does it track income and rent?\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Political News Trust Gap\n\n\n\nSurvey data\n\n\nPolitics\n\n\nPython\n\n\n\nDoes following political news more closely go hand in hand with trusting politicians less — and does that differ by age?\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Political News Trust Gap\n\n\n\nSurvey data\n\n\nPolitics\n\n\nPython\n\n\n\nDoes following political news more closely go hand in hand with trusting politicians less — and does that differ by age?\n\n\n\n\n\n\n\nNo matching items\n\n\nSee all projects →"
   },
   {
     "objectID": "cv.html",
