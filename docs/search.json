@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "projects/margherita-index/index.html",
+    "href": "projects/margherita-index/index.html",
+    "title": "The Copenhagen Margherita Index",
+    "section": "",
+    "text": "Wolt scraping · district-level income & rent · R"
+  },
+  {
+    "objectID": "projects/margherita-index/index.html#the-question",
+    "href": "projects/margherita-index/index.html#the-question",
+    "title": "The Copenhagen Margherita Index",
+    "section": "The question",
+    "text": "The question\nIs pizza a cheap proxy for neighbourhood affluence? I scraped Margherita prices from Wolt across Copenhagen’s bydele and compared them with income and rent."
+  },
+  {
+    "objectID": "projects/margherita-index/index.html#data",
+    "href": "projects/margherita-index/index.html#data",
+    "title": "The Copenhagen Margherita Index",
+    "section": "Data",
+    "text": "Data\n\nPrices: scraped from Wolt (TODO: date range, number of restaurants)\nIncome / rent: TODO: source (e.g. Statistics Denmark)"
+  },
+  {
+    "objectID": "projects/margherita-index/index.html#findings",
+    "href": "projects/margherita-index/index.html#findings",
+    "title": "The Copenhagen Margherita Index",
+    "section": "Findings",
+    "text": "Findings\nTODO — lead with the one chart that answers the question.\n\n\nCode\n# Paste your analysis here. Set eval: true once your data path works.\nlibrary(tidyverse)\nprices &lt;- read_csv(\"data/prices.csv\")\nprices |&gt;\n  group_by(bydel) |&gt;\n  summarise(median_price = median(price)) |&gt;\n  ggplot(aes(reorder(bydel, median_price), median_price)) +\n  geom_col(fill = \"#2F4F3A\") +\n  coord_flip() +\n  labs(x = NULL, y = \"Median Margherita price (DKK)\")"
+  },
+  {
+    "objectID": "projects/margherita-index/index.html#links",
+    "href": "projects/margherita-index/index.html#links",
+    "title": "The Copenhagen Margherita Index",
+    "section": "Links",
+    "text": "Links\nCode on GitHub"
+  },
+  {
+    "objectID": "projects/do-hits-travel/index.html",
+    "href": "projects/do-hits-travel/index.html",
+    "title": "Do Hits Travel?",
+    "section": "",
+    "text": "Spotify regional charts · Python · DuckDB"
+  },
+  {
+    "objectID": "projects/do-hits-travel/index.html#the-question",
+    "href": "projects/do-hits-travel/index.html#the-question",
+    "title": "Do Hits Travel?",
+    "section": "The question",
+    "text": "The question\nWhen a song takes off in one country, does it follow in others — and which markets lead?"
+  },
+  {
+    "objectID": "projects/do-hits-travel/index.html#approach",
+    "href": "projects/do-hits-travel/index.html#approach",
+    "title": "Do Hits Travel?",
+    "section": "Approach",
+    "text": "Approach\nTODO — data source, markets compared, how “success” and “travel” are defined."
+  },
+  {
+    "objectID": "projects/do-hits-travel/index.html#findings",
+    "href": "projects/do-hits-travel/index.html#findings",
+    "title": "Do Hits Travel?",
+    "section": "Findings",
+    "text": "Findings\nTODO — one or two charts plus a 2–3 sentence takeaway."
+  },
+  {
+    "objectID": "projects/do-hits-travel/index.html#links",
+    "href": "projects/do-hits-travel/index.html#links",
+    "title": "Do Hits Travel?",
+    "section": "Links",
+    "text": "Links\nRepository · Slides"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "The Copenhagen Margherita Index\n\n\n\nWeb scraping\n\n\nCopenhagen\n\n\nR\n\n\n\nWhat does a Margherita cost across Copenhagen’s districts — and does it track income and rent?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDo Hits Travel?\n\n\n\nSpotify\n\n\nPython\n\n\nSQL\n\n\n\nDoes early chart success in one music market predict success in another?\n\n\n\nNov 2026\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Lissi Strasser",
+    "section": "",
+    "text": "Hi, I’m Lissi — an MSc student in Social Data Science at the University of Copenhagen, with a background in political science (BA, University of Mannheim) and hands-on experience in market research.\nI like questions that sit between people and data: what travels across borders, what things cost where, and how trust and opinion form. I work in R, Python and SQL, and I care about turning analysis into something people can actually read."
+  },
+  {
+    "objectID": "index.html#currently",
+    "href": "index.html#currently",
+    "title": "Lissi Strasser",
+    "section": "Currently",
+    "text": "Currently\n\nStudent Business Analyst at Klarifi\nMSc Social Data Science, University of Copenhagen (2026–2028)"
+  },
+  {
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
+    "title": "Lissi Strasser",
+    "section": "Selected projects",
+    "text": "Selected projects\n\nThe Copenhagen Margherita Index: Wolt pizza prices vs. income and rent across Copenhagen\nDo Hits Travel?: Spotify chart success across markets\n\n→ All projects"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Download PDF"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nMSc Social Data Science — University of Copenhagen · 2026–2028\nBA Political Science (minor: Media & Communication Studies) — University of Mannheim · 2026 · grade 1.7 Thesis: Between Borders and Belonging: The Influence of National Identity on EU Integration Attitudes Exchange semester, European Studies — Maastricht University · 2025"
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "CV",
+    "section": "Experience",
+    "text": "Experience\nStudent Business Analyst — Klarifi, Lyngby · 2026–\nMarket Research Intern — Spiegel-Institut Mannheim · 05/2026–07/2026\nCustomer & Market Intelligence Intern — Mack One / Europa-Park · 01/2026–04/2026\nStudent Assistant — GESIS, German Microdata Lab · 02/2025–12/2025"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\nLanguages: R, Python, SQL (DuckDB, SQLite) · Tools: Quarto, Shiny, Tableau, Git Spoken: German (native), English (fluent), French & Spanish (good)"
+  }
+]

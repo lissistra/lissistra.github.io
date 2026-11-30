@@ -1,0 +1,44 @@
+---
+title: "The Copenhagen Margherita Index"
+description: "What does a Margherita cost across Copenhagen's districts — and does it track income and rent?"
+date: 2026-11-15
+categories: [Web scraping, Copenhagen, R]
+# image: thumbnail.png      # TODO: a chart screenshot makes the card pop
+---
+
+::: {.stack}
+Wolt scraping · district-level income & rent · R
+:::
+
+## The question
+
+Is pizza a cheap proxy for neighbourhood affluence? I scraped Margherita prices from Wolt across Copenhagen's *bydele* and compared them with income and rent.
+
+## Data
+
+- **Prices:** scraped from Wolt (TODO: date range, number of restaurants)
+- **Income / rent:** TODO: source (e.g. Statistics Denmark)
+
+## Findings
+
+TODO — lead with the one chart that answers the question.
+
+```{r}
+#| label: example-chart
+#| echo: true
+#| eval: false
+# Paste your analysis here. Set eval: true once your data path works.
+library(tidyverse)
+prices <- read_csv("data/prices.csv")
+prices |>
+  group_by(bydel) |>
+  summarise(median_price = median(price)) |>
+  ggplot(aes(reorder(bydel, median_price), median_price)) +
+  geom_col(fill = "#2F4F3A") +
+  coord_flip() +
+  labs(x = NULL, y = "Median Margherita price (DKK)")
+```
+
+## Links
+
+[Code on GitHub](https://github.com/lissistra) <!-- TODO: repo link -->

@@ -1,0 +1,36 @@
+---
+title: "Lissi Strasser"
+subtitle: "Social Data Science · University of Copenhagen"
+toc: false
+about:
+  template: trestles
+  # image: images/profile.jpg     # TODO: add a photo to images/ and uncomment
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/lissistra
+    - icon: envelope
+      text: Email
+      href: mailto:lissistra@gmail.com
+    - icon: file-earmark-person
+      text: CV
+      href: cv.qmd
+---
+
+Hi, I'm Lissi — an MSc student in **Social Data Science** at the University of Copenhagen, with a background in political science (BA, University of Mannheim) and hands-on experience in market research.
+
+I like questions that sit between people and data: what travels across borders, what things cost where, and how trust and opinion form. I work in **R**, **Python** and **SQL**, and I care about turning analysis into something people can actually read.
+
+<!-- TODO: edit the paragraph above in your own voice -->
+
+## Currently
+
+- Student Business Analyst at **Klarifi**
+- MSc Social Data Science, University of Copenhagen (2026–2028)
+
+## Selected projects
+
+- [The Copenhagen Margherita Index](projects/margherita-index/index.qmd): Wolt pizza prices vs. income and rent across Copenhagen
+- [Do Hits Travel?](projects/do-hits-travel/index.qmd): Spotify chart success across markets
+
+→ [All projects](projects.qmd)

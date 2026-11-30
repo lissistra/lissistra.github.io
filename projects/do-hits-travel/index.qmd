@@ -1,0 +1,27 @@
+---
+title: "Do Hits Travel?"
+description: "Does early chart success in one music market predict success in another?"
+date: 2026-11-14
+categories: [Spotify, Python, SQL]
+# image: thumbnail.png
+---
+
+::: {.stack}
+Spotify regional charts · Python · DuckDB
+:::
+
+## The question
+
+When a song takes off in one country, does it follow in others — and which markets lead?
+
+## Approach
+
+TODO — data source, markets compared, how "success" and "travel" are defined.
+
+## Findings
+
+TODO — one or two charts plus a 2–3 sentence takeaway.
+
+## Links
+
+[Repository](https://github.com/lissistra) · [Slides](#) <!-- TODO -->

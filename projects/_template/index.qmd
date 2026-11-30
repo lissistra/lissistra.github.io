@@ -1,0 +1,26 @@
+---
+title: "Project title"
+description: "One sentence: the question this project answers."
+date: 2026-12-01
+categories: [Topic, Tool]
+# image: thumbnail.png
+draft: true          # hidden from the site until you delete this line
+---
+
+::: {.stack}
+Data source · method · tools
+:::
+
+## The question
+
+## Data
+
+## Approach
+
+## Findings
+
+## What I'd do next
+
+## Links
+
+[Code on GitHub](https://github.com/lissistra)

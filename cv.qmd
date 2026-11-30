@@ -1,0 +1,30 @@
+---
+title: "CV"
+toc: false
+---
+
+<a class="btn-forest" href="files/Lissi_Strasser_CV.pdf">Download PDF</a>
+<!-- TODO: drop your CV PDF into files/ with that name -->
+
+## Education
+
+**MSc Social Data Science** — University of Copenhagen · 2026–2028
+
+**BA Political Science** (minor: Media & Communication Studies) — University of Mannheim · 2026 · grade 1.7
+Thesis: *Between Borders and Belonging: The Influence of National Identity on EU Integration Attitudes*
+Exchange semester, European Studies — Maastricht University · 2025
+
+## Experience
+
+**Student Business Analyst** — Klarifi, Lyngby · 2026–
+
+**Market Research Intern** — Spiegel-Institut Mannheim · 05/2026–07/2026
+
+**Customer & Market Intelligence Intern** — Mack One / Europa-Park · 01/2026–04/2026
+
+**Student Assistant** — GESIS, German Microdata Lab · 02/2025–12/2025
+
+## Skills
+
+**Languages:** R, Python, SQL (DuckDB, SQLite) · **Tools:** Quarto, Shiny, Tableau, Git
+**Spoken:** German (native), English (fluent), French & Spanish (good)

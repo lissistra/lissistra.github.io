@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages serves from /docs
+
+website:
+  title: "Lissi Strasser"
+  site-url: https://lissistra.github.io
+  description: "Social data science portfolio — projects, code and write-ups."
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/lissistra
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/   # TODO: your LinkedIn URL
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:lissistra@gmail.com
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Lissi Strasser · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, custom.scss]
+    toc: true
+    code-fold: true          # code hidden by default, one click to show
+    code-tools: true
+    smooth-scroll: true
+
+execute:
+  freeze: auto               # only re-run code when a page changes
